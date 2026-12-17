@@ -1,0 +1,55 @@
+baseURL = "https://blog.cubemaster.de/"
+languageCode = "en-us"
+title = "bloggingfinch"
+theme = "PaperMod"
+enableRobotsTXT = true
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[params]
+  env = "production"
+  author = "Benjamin Finck"
+  description = "Homelab, self-hosting and automation"
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  ShowBreadCrumbs = true
+  ShowPostNavLinks = true
+
+  [params.homeInfoParams]
+    Title = "Hi, I'm Benjamin 👋"
+    Content = "I write about my homelab, self-hosting and the things I learn along the way."
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/cube-m4st3r"
+
+  [[params.socialIcons]]
+    name = "bluesky"
+    url = "https://bsky.app/profile/cubem4st3r.bsky.social"
+
+  [[params.socialIcons]]
+    name = "rss"
+    url = "index.xml"
+
+[[menu.main]]
+  name = "Posts"
+  url = "/posts/"
+  weight = 10
+
+[[menu.main]]
+  name = "Tags"
+  url = "/tags/"
+  weight = 20
+
+[[menu.main]]
+  name = "Archive"
+  url = "/archives/"
+  weight = 30
+
+[[menu.main]]
+  name = "Search"
+  url = "/search/"
+  weight = 40
